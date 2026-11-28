@@ -5,7 +5,7 @@ import ChooseLanguage from './components/ChooseLanguage'
 import BirthDate from './components/BirthDate'
 import GreetingsList from './components/GreetingsList'
 
-const greetings = ['יום הולדת שמח!', 'שתזכה לשנים רבות', 'עד 120!']
+const greetings = ['יום הולדת שמח!', 'שתזכה לחיים מאושרים', 'עד 120!']
 
 function App() {
   const [birthDate, setBirthDate] = useState(new Date(2015, 10, 20))
